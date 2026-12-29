@@ -1,0 +1,129 @@
+======================================================================
+1. PDF REPORT
+======================================================================
+PASS  PDF opens; 23 pages (got 23)
+PASS  title metadata: 'Clearing the Season ΓÇö XY Retail Project Report'
+PASS  author metadata: 'Anik Das'
+PASS  size 1,706 KB < 10 MB limit
+PASS  all content pages have substantial text (short pages: [])
+      total words: 11,484; images embedded: 22
+      fonts in PDF: ['AAAAAA+Consolas', 'AAAAAA+SegoeUI', 'AAAAAA+SegoeUI-Bold', 'AAAAAA+SegoeUI-BoldItalic', 'AAAAAA+SegoeUI-Italic', 'Helvetica']
+PASS  all non-base-14 fonts embedded (Segoe UI, Consolas)
+
+   Contents page (page 2) entries and located heading pages:
+PASS  TOC 'Executive summary' listed at page 3; heading actually on page 3
+PASS  TOC '01 The decision and why it is hard' listed at page 4; heading actually on page 4
+PASS  TOC '02 Data: a calibrated stand-in for client data' listed at page 5; heading actually on page 5
+PASS  TOC '03 Model I' listed at page 8; heading actually on page 8
+PASS  TOC '04 Model II' listed at page 12; heading actually on page 12
+PASS  TOC '05 Results' listed at page 14; heading actually on page 14
+PASS  TOC '06 From the simulator' listed at page 18; heading actually on page 18
+PASS  TOC '07 Conclusion' listed at page 20; heading actually on page 20
+PASS  TOC 'References' listed at page 20; heading actually on page 20
+PASS  TOC 'Appendix A' listed at page 21; heading actually on page 21
+PASS  TOC 'Appendix B' listed at page 22; heading actually on page 22
+PASS  TOC 'Appendix C' listed at page 23; heading actually on page 23
+PASS  Contents line for 'Executive summary' shows page number 3 (parsed [3])
+PASS  Contents line for '01 The decision and why it is hard' shows page number 4 (parsed [4])
+PASS  Contents line for '02 Data: a calibrated stand-in for client data' shows page number 5 (parsed [5])
+PASS  Contents line for '03 Model I' shows page number 8 (parsed [8])
+PASS  Contents line for '04 Model II' shows page number 12 (parsed [12])
+PASS  Contents line for '05 Results' shows page number 14 (parsed [14])
+PASS  Contents line for '06 From the simulator' shows page number 18 (parsed [18])
+PASS  Contents line for '07 Conclusion' shows page number 20 (parsed [20])
+PASS  Contents line for 'References' shows page number 20 (parsed [20])
+PASS  Contents line for 'Appendix A' shows page number 21 (parsed [21])
+PASS  Contents line for 'Appendix B' shows page number 22 (parsed [22])
+PASS  Contents line for 'Appendix C' shows page number 23 (parsed [23])
+PASS  no stray text 'Septem'
+PASS  no stray text 'Table 1. Table'
+PASS  no stray text 'Figure 1. Figure'
+PASS  no stray text 'd╠â'
+PASS  no stray text 'Γê╝'
+PASS  no stray text 'eight alternatives'
+PASS  no stray text 'Five ways'
+PASS  no stray text 'TODO'
+PASS  no stray text 'PLACEHOLDER'
+PASS  no stray text '{placeholder}'
+PASS  no replacement/box glyphs in extracted text
+PASS  cover shows name, roll number, cohort
+PASS  cover shows course
+PASS  cover flags simulator
+PASS  disclosure box present
+PASS  contents page present
+
+======================================================================
+2. NUMBERS IN REPORT vs results.json
+======================================================================
+PASS  EM beta -2.19 appears (-2.19)
+PASS  EM CI lower -2.46 appears (-2.46)
+PASS  EM CI upper -1.93 appears (-1.93)
+PASS  naive beta -1.88 appears (-1.88)
+PASS  pooled poisson -1.67 appears (-1.67)
+PASS  FE NB all -2.81 appears (-2.81)
+PASS  adaptive-only -6.43 appears (-6.43)
+PASS  DP-EM margin 542 appears (542)
+PASS  tuned margin 513 appears (513)
+PASS  oracle margin 549 appears (549)
+PASS  +5.7% lift appears (5.7%)
+PASS  1.2% regret appears (1.2%)
+PASS  88.6% sell-through appears (88.6%)
+PASS  92.3% styles improved appears (92.3%)
+PASS  Table 1 through Table 12 captions present
+PASS  Figure 1ΓÇô11 captions present
+
+======================================================================
+3. MARKDOWN FILES
+======================================================================
+PASS  XY_Retail_Application_Paragraph.md exists (2,785 chars)
+PASS  XY_Retail_Form_Answers.md exists (2,679 chars)
+PASS  XY_Retail_Interview_Cheat_Sheet.md exists (6,476 chars)
+      main paragraph: 186 words, 1192 characters
+PASS  main paragraph length sensible for a form field
+      short paragraph: 111 words, 737 characters
+PASS  paragraph mentions ΓêÆ2.19
+PASS  paragraph mentions ΓêÆ2.46
+PASS  paragraph mentions ΓêÆ1.93
+PASS  paragraph mentions ΓêÆ2.20
+PASS  paragraph mentions 5.7%
+PASS  paragraph mentions 92%
+PASS  form answers contain '2025EM1100026'
+PASS  form answers contain 'Anik Das'
+PASS  form answers contain 'M.Sc - Data Science & AI'
+PASS  form answers contain 'Cohort 1'
+PASS  form answers contain '3:00 PM'
+PASS  form answers contain '30 December 2026'
+PASS  form answers contain 'XY_Retail_Project_Report_Anik_Das.pdf'
+PASS  form answers contain '23 pages'
+
+======================================================================
+4. ZIP ARCHIVE
+======================================================================
+PASS  zip CRC check passes
+PASS  zip has 59 files
+PASS  zip contains XY_Retail_Project/src/run_experiments.py
+PASS  zip contains XY_Retail_Project/src/build_report.py
+PASS  zip contains XY_Retail_Project/README.md
+PASS  zip contains XY_Retail_Project/requirements.txt
+PASS  zip contains XY_Retail_Project/outputs/results.json
+PASS  zip contains XY_Retail_Project/figures/fig01_eda.png
+PASS  zip excludes scratch/cache/preview files
+
+======================================================================
+5. CODE SANITY (syntax compile of all project scripts)
+======================================================================
+PASS  build_report.py compiles
+PASS  dl_benchmark.py compiles
+PASS  dp_policy.py compiles
+PASS  estimation.py compiles
+PASS  make_figures.py compiles
+PASS  mc_bias.py compiles
+PASS  report_lib.py compiles
+PASS  run_experiments.py compiles
+PASS  simulate.py compiles
+PASS  verify_deliverables.py compiles
+      10 source files
+
+======================================================================
+OVERALL: ALL CHECKS PASSED
+======================================================================

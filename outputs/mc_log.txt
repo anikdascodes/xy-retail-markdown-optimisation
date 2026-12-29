@@ -1,0 +1,45 @@
+seed 20261230: pooled=-1.666 allFE_NB=-2.810 pilot naive=-1.877 EM=-2.195 k_EM=3.35
+seed 11: pooled=-1.355 allFE_NB=-2.555 pilot naive=-1.716 EM=-1.902 k_EM=3.36
+seed 22: pooled=-1.372 allFE_NB=-2.670 pilot naive=-1.831 EM=-2.124 k_EM=3.25
+seed 33: pooled=-1.546 allFE_NB=-2.835 pilot naive=-2.009 EM=-2.298 k_EM=3.28
+seed 44: pooled=-1.495 allFE_NB=-2.809 pilot naive=-2.195 EM=-2.462 k_EM=3.19
+seed 55: pooled=-1.349 allFE_NB=-2.743 pilot naive=-2.018 EM=-2.193 k_EM=3.34
+seed 66: pooled=-1.396 allFE_NB=-2.792 pilot naive=-2.109 EM=-2.337 k_EM=3.30
+seed 77: pooled=-1.525 allFE_NB=-2.990 pilot naive=-2.376 EM=-2.745 k_EM=2.96
+{
+  "pooled_poisson": {
+    "mean": -1.4628443174631856,
+    "sd": 0.11352172647841453,
+    "bias": 0.7371556825368146,
+    "rmse": 0.7447649192068103
+  },
+  "fe_nb_all": {
+    "mean": -2.775709969162718,
+    "sd": 0.12708563277059146,
+    "bias": -0.5757099691627179,
+    "rmse": 0.5878553239471017
+  },
+  "pilot_fe_poisson": {
+    "mean": -1.9866093814756236,
+    "sd": 0.21555232905248567,
+    "bias": 0.21339061852437657,
+    "rmse": 0.29358220622880615
+  },
+  "pilot_naive_nb": {
+    "mean": -2.0164370371035023,
+    "sd": 0.2117316825068386,
+    "bias": 0.18356296289649787,
+    "rmse": 0.27004051279830327
+  },
+  "pilot_em_nb": {
+    "mean": -2.2819831681798712,
+    "sd": 0.24923489465483661,
+    "bias": -0.08198316817987106,
+    "rmse": 0.24713259293184212
+  },
+  "truth": -2.2,
+  "n_datasets": 8,
+  "pilot_em_k_mean": 3.2544441681402163,
+  "pilot_naive_k_mean": 3.197303365467547
+}
+done in 64.5s

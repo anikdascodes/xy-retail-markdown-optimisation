@@ -1,0 +1,19 @@
+  epoch    0  train_loss 3.0251  val_loss 2.6961  k=1.436
+  epoch  100  train_loss 2.0368  val_loss 2.2017  k=1.428
+  epoch  200  train_loss 2.0112  val_loss 2.2273  k=1.826
+  epoch  300  train_loss 2.0032  val_loss 2.2422  k=2.036
+  epoch  400  train_loss 2.0005  val_loss 2.2491  k=2.131
+  epoch  500  train_loss 1.9996  val_loss 2.2512  k=2.169
+  epoch  599  train_loss 1.9984  val_loss 2.2528  k=2.184
+  early stopping: best epoch 80, val loss 2.1935
+  emb step    0  loss 2.3049
+  emb step  200  loss 1.9791
+  emb step  400  loss 1.9791
+  emb step  600  loss 1.9791
+  emb step  799  loss 1.9791
+                  model  mean_loglik  se_loglik  rel_bias_pct  mae_units     k  implied_elasticity
+     NB - EM (censored)       -2.315      0.039         5.808      1.134 3.353              -2.195
+             NB - naive       -2.308      0.039        -1.035      0.969 3.187              -1.877
+Neural net (embeddings)       -2.312      0.039         6.460      1.081 1.330              -2.104
+      Oracle (true DGP)       -2.237      0.037         0.000      0.000 2.500              -2.200
+Done in 9.4s; NN params=3082, NB FE params=376

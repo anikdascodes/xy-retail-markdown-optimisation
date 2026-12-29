@@ -1,0 +1,12 @@
+saved fig01_eda.png
+saved fig02_price_histories.png
+saved fig03_elasticity_estimates.png
+saved fig04_em_convergence.png
+saved fig05_demand_recovery.png
+saved fig06_dp_policy_maps.png
+saved fig07_policy_comparison.png
+saved fig08_per_style_lift.png
+saved fig09_robustness.png
+saved fig10_dl_benchmark.png
+saved fig11_gamma_alpha.png
+done
